@@ -1,0 +1,1 @@
+// Model struktur data pengguna

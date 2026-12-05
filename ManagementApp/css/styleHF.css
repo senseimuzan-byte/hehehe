@@ -1,0 +1,29 @@
+*,
+html {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    /* text-decoration: none; */
+    font-family: "inter", sans-serif;
+    color: black;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    border: black solid 1px;
+    border-radius:1rem;
+    width: 40%;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 14rem;
+}
